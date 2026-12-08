@@ -1,0 +1,202 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="52Cof8rwksWNN4AX0dk3">
+    <mxGraphModel dx="5539" dy="4221" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="clientZone" parent="1" style="swimlane;html=1;rounded=1;startSize=34;horizontal=1;fillColor=#dae8fc;swimlaneFillColor=#f5f9ff;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;whiteSpace=wrap;" value="ZONA CLIENT – FLUTTER" vertex="1">
+          <mxGeometry height="1050" width="680" x="-310" y="-30" as="geometry" />
+        </mxCell>
+        <mxCell id="frontend" parent="clientZone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4e79a7;strokeWidth=2;fontSize=12;align=center;verticalAlign=middle;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;FrontendApp&lt;/b&gt;&lt;br&gt;Flutter Client&lt;br&gt;Login • Dashboard&lt;br&gt;Transfer • Statement&lt;br&gt;Transactions • Reports" vertex="1">
+          <mxGeometry height="135" width="210" x="40" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="atmapp" parent="clientZone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4e79a7;strokeWidth=2;fontSize=12;align=center;verticalAlign=middle;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;ATMApp&lt;/b&gt;&lt;br&gt;Flutter ATM&lt;br&gt;Login • Deposit&lt;br&gt;Withdraw" vertex="1">
+          <mxGeometry height="135" width="210" x="450" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="apiconfig" parent="clientZone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=12;align=center;verticalAlign=middle;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;ApiConfig&lt;/b&gt;&lt;br&gt;baseUrl&lt;br&gt;API endpoints" vertex="1">
+          <mxGeometry height="100" width="240" x="220" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="services" parent="clientZone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4e79a7;strokeWidth=2;fontSize=12;align=center;verticalAlign=middle;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;Services&lt;/b&gt;&lt;br&gt;AuthService • TransferService&lt;br&gt;StatementService • TransactionService&lt;br&gt;ReportService • AtmService" vertex="1">
+          <mxGeometry height="140" width="380" x="150" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="frontend_api" edge="1" parent="clientZone" source="frontend" style="endArrow=open;html=1;rounded=0;strokeColor=#4e79a7;strokeWidth=2;" target="apiconfig">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="frontend_services" edge="1" parent="clientZone" source="frontend" style="endArrow=open;html=1;rounded=0;strokeColor=#4e79a7;strokeWidth=2;" target="services">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="atm_api" edge="1" parent="clientZone" source="atmapp" style="endArrow=open;html=1;rounded=0;strokeColor=#4e79a7;strokeWidth=2;" target="apiconfig">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="atm_services" edge="1" parent="clientZone" source="atmapp" style="endArrow=open;html=1;rounded=0;strokeColor=#4e79a7;strokeWidth=2;" target="services">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="services_api" edge="1" parent="clientZone" source="services" style="endArrow=open;html=1;rounded=0;strokeColor=#d6b656;fontSize=10;" target="apiconfig" value="configurare URL">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="serverZone" parent="1" style="swimlane;html=1;rounded=1;startSize=34;horizontal=1;fillColor=#d5e8d4;swimlaneFillColor=#f5fff5;strokeColor=#82b366;fontStyle=1;fontSize=16;whiteSpace=wrap;" value="ZONA SERVER – SPRING BOOT" vertex="1">
+          <mxGeometry height="1050" width="1520" x="605" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" parent="serverZone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=12;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;AuthModule&lt;/b&gt;&lt;br&gt;Login • Credentials&lt;br&gt;JWT • Roles • Accounts" vertex="1">
+          <mxGeometry height="115" width="220" x="30" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="transfer" parent="serverZone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=12;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;TransferModule&lt;/b&gt;&lt;br&gt;Validări • Ledger&lt;br&gt;Solduri • Idempotență" vertex="1">
+          <mxGeometry height="115" width="220" x="525" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="atm" parent="serverZone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=12;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;AtmModule&lt;/b&gt;&lt;br&gt;Depuneri • Retrageri&lt;br&gt;Conturi interne ATM" vertex="1">
+          <mxGeometry height="115" width="220" x="770" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="transaction" parent="serverZone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=12;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;TransactionModule&lt;/b&gt;&lt;br&gt;Listare tranzacții&lt;br&gt;Paginare" vertex="1">
+          <mxGeometry height="115" width="220" x="1270" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="report" parent="serverZone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=12;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;ReportModule&lt;/b&gt;&lt;br&gt;22 rapoarte&lt;br&gt;Agregări • JOIN • Subquery" vertex="1">
+          <mxGeometry height="115" width="220" x="1020" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="databaseModule" parent="serverZone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=12;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;DatabaseModule&lt;/b&gt;&lt;br&gt;JPA Entities&lt;br&gt;Spring Data Repositories&lt;br&gt;MySQL Connection" vertex="1">
+          <mxGeometry height="125" width="250" x="725" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="iauth" parent="serverZone" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;" value="IAuth&lt;br&gt;POST /api/auth/login" vertex="1">
+          <mxGeometry height="48" width="140" x="170" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="itransfer" parent="serverZone" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;" value="ITransfer&lt;br&gt;POST /api/transfer" vertex="1">
+          <mxGeometry height="48" width="140" x="170" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="iatm" parent="serverZone" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff;strokeColor=#82b366;fontSize=9;" value="IAtm&lt;br&gt;POST /api/atm/deposit&lt;br&gt;POST /api/atm/withdraw" vertex="1">
+          <mxGeometry height="55" width="160" x="190" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="istatement" parent="serverZone" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;" value="IStatement&lt;br&gt;GET /api/statement" vertex="1">
+          <mxGeometry height="48" width="140" x="170" y="547.5" as="geometry" />
+        </mxCell>
+        <mxCell id="itransaction" parent="serverZone" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;" value="ITransaction&lt;br&gt;GET /api/transactions" vertex="1">
+          <mxGeometry height="48" width="150" x="180" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="ireport" parent="serverZone" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;" value="IReport&lt;br&gt;GET /api/reports/**" vertex="1">
+          <mxGeometry height="48" width="140" x="190" y="663" as="geometry" />
+        </mxCell>
+        <mxCell id="iaccount" parent="serverZone" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff;strokeColor=#82b366;fontSize=10;" value="IAccount&lt;br&gt;GET /api/accounts" vertex="1">
+          <mxGeometry height="48" width="150" x="280" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_db" edge="1" parent="serverZone" source="auth" style="dashed=1;endArrow=open;html=1;strokeColor=#d6b656;strokeWidth=2;" target="databaseModule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="transfer_db" edge="1" parent="serverZone" source="transfer" style="dashed=1;endArrow=open;html=1;strokeColor=#d6b656;strokeWidth=2;" target="databaseModule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="atm_db" edge="1" parent="serverZone" source="atm" style="dashed=1;endArrow=open;html=1;strokeColor=#d6b656;strokeWidth=2;" target="databaseModule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="statement_db" edge="1" parent="serverZone" source="statement" style="dashed=1;endArrow=open;html=1;strokeColor=#d6b656;strokeWidth=2;" target="databaseModule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="transaction_db" edge="1" parent="serverZone" source="transaction" style="dashed=1;endArrow=open;html=1;strokeColor=#d6b656;strokeWidth=2;" target="databaseModule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="report_db" edge="1" parent="serverZone" source="report" style="dashed=1;endArrow=open;html=1;strokeColor=#d6b656;strokeWidth=2;" target="databaseModule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="account_api" edge="1" parent="serverZone" source="statement" style="dashed=1;endArrow=open;html=1;strokeColor=#82b366;fontSize=9;" target="iaccount" value="expusă de backend">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BZbEYIPctC71woqjY-Fy-1" edge="1" parent="serverZone" source="auth" style="dashed=1;endArrow=open;html=1;strokeColor=#82b366;fontSize=9;" target="statement" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="741" y="125" as="sourcePoint" />
+            <mxPoint x="712" y="595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="statement" parent="serverZone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=12;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;StatementModule&lt;/b&gt;&lt;br&gt;Generare extras PDF&lt;br&gt;Snapshot-uri • Tranzacții" vertex="1">
+          <mxGeometry height="115" width="220" x="280" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="security" parent="serverZone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=12;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;SecurityModule&lt;/b&gt;&lt;br&gt;JWT Filter&lt;br&gt;Configurare securitate&lt;br&gt;Autorizare pe roluri" vertex="1">
+          <mxGeometry height="125" width="250" x="620" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_sec" edge="1" parent="serverZone" source="auth" style="dashed=1;endArrow=open;html=1;strokeColor=#9673a6;strokeWidth=2;" target="security">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="transfer_sec" edge="1" parent="serverZone" source="transfer" style="dashed=1;endArrow=open;html=1;strokeColor=#9673a6;strokeWidth=2;" target="security">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="atm_sec" edge="1" parent="serverZone" source="atm" style="dashed=1;endArrow=open;html=1;strokeColor=#9673a6;strokeWidth=2;" target="security">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="statement_sec" edge="1" parent="serverZone" source="statement" style="dashed=1;endArrow=open;html=1;strokeColor=#9673a6;strokeWidth=2;" target="security">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="transaction_sec" edge="1" parent="serverZone" source="transaction" style="dashed=1;endArrow=open;html=1;strokeColor=#9673a6;strokeWidth=2;" target="security">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="report_sec" edge="1" parent="serverZone" source="report" style="dashed=1;endArrow=open;html=1;strokeColor=#9673a6;strokeWidth=2;" target="security">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="security_db" edge="1" parent="serverZone" source="security" style="dashed=1;endArrow=open;html=1;strokeColor=#9673a6;strokeWidth=2;" target="databaseModule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dbZone" parent="1" style="swimlane;html=1;rounded=1;startSize=34;horizontal=1;fillColor=#f8cecc;swimlaneFillColor=#fff8f8;strokeColor=#b85450;fontStyle=1;fontSize=16;whiteSpace=wrap;" value="ZONA BAZĂ DE DATE – MYSQL" vertex="1">
+          <mxGeometry height="1050" width="390" x="2150" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="mysql" parent="dbZone" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#ffffff;strokeColor=#b85450;strokeWidth=2;fontSize=13;" value="&lt;&lt;database&gt;&gt;&lt;br&gt;&lt;b&gt;MySQLDatabase&lt;/b&gt;&lt;br&gt;sistem_bancar_db&lt;br&gt;&lt;br&gt;Clienți • Conturi&lt;br&gt;Tranzacții • Ledger&lt;br&gt;Snapshot-uri" vertex="1">
+          <mxGeometry height="210" width="280" x="55" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="ijdbc" parent="dbZone" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff;strokeColor=#b85450;fontSize=11;" value="IJDBC&lt;br&gt;Conexiune JDBC" vertex="1">
+          <mxGeometry height="55" width="140" x="125" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="db_jdbc" edge="1" parent="dbZone" source="ijdbc" style="dashed=1;endArrow=open;html=1;strokeColor=#b85450;strokeWidth=2;" target="mysql">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="database_ijdbc" edge="1" parent="1" source="databaseModule" style="endArrow=open;html=1;strokeColor=#b85450;strokeWidth=2;fontSize=11;" target="ijdbc" value="JDBC">
+          <mxGeometry relative="1" x="-0.1029" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="http_auth" edge="1" parent="1" source="services" style="endArrow=open;html=1;strokeColor=#008a00;strokeWidth=2;fontSize=10;" target="iauth" value="HTTP / IAuth">
+          <mxGeometry relative="1" x="0.1434" as="geometry">
+            <Array as="points">
+              <mxPoint x="570" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="http_transfer" edge="1" parent="1" source="services" style="endArrow=open;html=1;strokeColor=#008a00;strokeWidth=2;fontSize=10;" target="itransfer" value="HTTP / ITransfer">
+          <mxGeometry relative="1" x="-0.0041" as="geometry">
+            <Array as="points">
+              <mxPoint x="585" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="http_statement" edge="1" parent="1" source="services" style="endArrow=open;html=1;strokeColor=#008a00;strokeWidth=2;fontSize=10;" target="istatement" value="HTTP / IStatement">
+          <mxGeometry relative="1" x="0.3303" as="geometry">
+            <Array as="points">
+              <mxPoint x="590" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="http_transaction" edge="1" parent="1" source="services" style="endArrow=open;html=1;strokeColor=#008a00;strokeWidth=2;fontSize=10;" target="itransaction" value="HTTP / ITransaction">
+          <mxGeometry relative="1" x="0.1598" as="geometry">
+            <Array as="points">
+              <mxPoint x="590" y="610" />
+              <mxPoint x="760" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="http_report" edge="1" parent="1" source="services" style="endArrow=open;html=1;strokeColor=#008a00;strokeWidth=2;fontSize=10;" target="ireport" value="HTTP / IReport">
+          <mxGeometry relative="1" x="-0.1378" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="http_atm" edge="1" parent="1" source="services" style="endArrow=open;html=1;strokeColor=#008a00;strokeWidth=2;fontSize=10;" target="iatm" value="HTTP / IAtm">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacing=8;" value="&lt;b&gt;LEGENDĂ&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#008a00&quot;&gt;━━━&lt;/font&gt; HTTP – apel API&lt;br&gt;&lt;font color=&quot;#9673a6&quot;&gt;┄┄┄&lt;/font&gt; Dependență către SecurityModule&lt;br&gt;&lt;font color=&quot;#d6b656&quot;&gt;┄┄┄&lt;/font&gt; Dependență către DatabaseModule&lt;br&gt;&lt;font color=&quot;#b85450&quot;&gt;━━━&lt;/font&gt; JDBC – acces bază de date&lt;br&gt;Cerc = interfață expusă" vertex="1">
+          <mxGeometry height="130" width="650" x="30" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;spacing=8;" value="Notă: IAccount este interfața API pentru GET /api/accounts. Este expusă de backend și poate fi apelată de client printr-un serviciu dedicat; în lista Services din șablon nu este nominalizat un AccountService separat." vertex="1">
+          <mxGeometry height="100" width="800" x="760" y="1160" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

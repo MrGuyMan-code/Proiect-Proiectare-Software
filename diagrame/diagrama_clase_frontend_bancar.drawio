@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-08T21:15:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="bank-frontend-uml" name="Diagrama clase frontend">
+    <mxGraphModel dx="1500" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1350" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="pkg_screens" value="lib/screens" style="swimlane;html=1;startSize=28;rounded=1;whiteSpace=wrap;fillColor=#f5f5f5;swimlaneFillColor=#ffffff;strokeColor=#666666;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="30" y="30" width="650" height="650" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_services" value="lib/services" style="swimlane;html=1;startSize=28;rounded=1;whiteSpace=wrap;fillColor=#f5f5f5;swimlaneFillColor=#ffffff;strokeColor=#666666;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="720" y="30" width="520" height="650" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_models" value="lib/models" style="swimlane;html=1;startSize=28;rounded=1;whiteSpace=wrap;fillColor=#f5f5f5;swimlaneFillColor=#ffffff;strokeColor=#666666;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="30" y="730" width="420" height="300" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_config" value="lib/config" style="swimlane;html=1;startSize=28;rounded=1;whiteSpace=wrap;fillColor=#f5f5f5;swimlaneFillColor=#ffffff;strokeColor=#666666;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="490" y="730" width="300" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="pkg_main" value="lib/main.dart" style="swimlane;html=1;startSize=28;rounded=1;whiteSpace=wrap;fillColor=#f5f5f5;swimlaneFillColor=#ffffff;strokeColor=#666666;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="850" y="730" width="300" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="sc_LoginScreen" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Screen&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;LoginScreen&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;email&lt;br&gt;password&lt;br&gt;login button" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#eaf2f8;" vertex="1" parent="pkg_screens">
+          <mxGeometry x="12" y="45" width="205" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="sc_DashboardScreen" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Screen&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;DashboardScreen&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;account cards carousel&lt;br&gt;transfer / statement / transactions&lt;br&gt;reports (ADMIN only)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#eaf2f8;" vertex="1" parent="pkg_screens">
+          <mxGeometry x="235" y="45" width="205" height="145" as="geometry"/>
+        </mxCell>
+        <mxCell id="sc_TransferScreen" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Screen&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;TransferScreen&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;source account ComboBox&lt;br&gt;destination IBAN, amount, description" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#eaf2f8;" vertex="1" parent="pkg_screens">
+          <mxGeometry x="458" y="45" width="205" height="145" as="geometry"/>
+        </mxCell>
+        <mxCell id="sc_StatementScreen" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Screen&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;StatementScreen&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;account ComboBox&lt;br&gt;date range picker&lt;br&gt;download button" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#eaf2f8;" vertex="1" parent="pkg_screens">
+          <mxGeometry x="12" y="235" width="205" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="sc_TransactionsScreen" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Screen&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;TransactionsScreen&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;transaction list&lt;br&gt;pagination" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#eaf2f8;" vertex="1" parent="pkg_screens">
+          <mxGeometry x="235" y="235" width="205" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="sc_ReportsScreen" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Screen&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;ReportsScreen&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;report list (ADMIN only)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#eaf2f8;" vertex="1" parent="pkg_screens">
+          <mxGeometry x="458" y="235" width="205" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="sc_ReportDetailScreen" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Screen&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;ReportDetailScreen&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;report data&lt;br&gt;pagination when needed" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#eaf2f8;" vertex="1" parent="pkg_screens">
+          <mxGeometry x="12" y="425" width="205" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="sc_AtmScreen" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Screen&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;AtmScreen&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;deposit / withdraw (optional)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#eaf2f8;" vertex="1" parent="pkg_screens">
+          <mxGeometry x="235" y="425" width="205" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="sv_AuthService" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;AuthService&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;login(email, password)&lt;br&gt;getMyAccounts()&lt;br&gt;logout()" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#e8f5e9;" vertex="1" parent="pkg_services">
+          <mxGeometry x="12" y="45" width="230" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="sv_TransferService" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;TransferService&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;executeTransfer(sourceIban, targetIban, amount, description, idempotencyKey)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#e8f5e9;" vertex="1" parent="pkg_services">
+          <mxGeometry x="262" y="45" width="230" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="sv_StatementService" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;StatementService&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;downloadStatement(iban, start, end): File" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#e8f5e9;" vertex="1" parent="pkg_services">
+          <mxGeometry x="12" y="235" width="230" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="sv_TransactionService" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;TransactionService&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;getTransactions(iban, page, size): Map&lt;String, dynamic&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#e8f5e9;" vertex="1" parent="pkg_services">
+          <mxGeometry x="262" y="235" width="230" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="sv_ReportService" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;ReportService&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;22 metode de rapoarte&lt;br&gt;ex. getTotalBalance(), getTopClients()" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#e8f5e9;" vertex="1" parent="pkg_services">
+          <mxGeometry x="12" y="425" width="230" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="sv_AtmService" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;AtmService&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;deposit(iban, amount)&lt;br&gt;withdraw(iban, amount)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#e8f5e9;" vertex="1" parent="pkg_services">
+          <mxGeometry x="262" y="425" width="230" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_Account" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Model&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;Account&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;iban: String&lt;br&gt;balance: num&lt;br&gt;currency: String&lt;br&gt;type: String" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#fff8e1;" vertex="1" parent="pkg_models">
+          <mxGeometry x="12" y="45" width="185" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_Transaction" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Model&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;Transaction&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;date: DateTime&lt;br&gt;description: String&lt;br&gt;amount: num&lt;br&gt;type: String&lt;br&gt;otherIban: String" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#fff8e1;" vertex="1" parent="pkg_models">
+          <mxGeometry x="212" y="45" width="185" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_StatementEntry" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Model&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;StatementEntry&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;model pentru intrare în extras" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#fff8e1;" vertex="1" parent="pkg_models">
+          <mxGeometry x="12" y="160" width="185" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="cfg_ApiConfig" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Configuration&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;ApiConfig&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;baseUrl: http://10.0.2.2:8080/api&lt;br&gt;endpoint-uri REST" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#f3e5f5;" vertex="1" parent="pkg_config">
+          <mxGeometry x="12" y="45" width="260" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="main_MyApp" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;Widget&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;MyApp&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;configurează MaterialApp și tema&lt;br&gt;pornește LoginScreen" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#fce4ec;" vertex="1" parent="pkg_main">
+          <mxGeometry x="12" y="45" width="260" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="ext_FlutterSecureStorage" value="&lt;div style='text-align:center'&gt;&amp;lt;&amp;lt;External library&amp;gt;&amp;gt;&lt;/div&gt;&lt;hr&gt;&lt;b&gt;FlutterSecureStorage&lt;/b&gt;&lt;br&gt;────────────&lt;br&gt;stochează token-ul JWT" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#333333;fillColor=#fff2cc;" vertex="1" parent="pkg_services">
+          <mxGeometry x="260" y="500" width="230" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel0" value="folosește" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_LoginScreen" target="sv_AuthService">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel1" value="după login" style="endArrow=open;html=1;rounded=0;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_LoginScreen" target="sc_DashboardScreen">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel2" value="buton transfer" style="endArrow=open;html=1;rounded=0;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_DashboardScreen" target="sc_TransferScreen">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel3" value="buton extras" style="endArrow=open;html=1;rounded=0;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_DashboardScreen" target="sc_StatementScreen">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel4" value="buton tranzacții" style="endArrow=open;html=1;rounded=0;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_DashboardScreen" target="sc_TransactionsScreen">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel5" value="buton rapoarte (ADMIN)" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_DashboardScreen" target="sc_ReportsScreen">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel6" value="folosește" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_TransferScreen" target="sv_TransferService">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel7" value="folosește" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_StatementScreen" target="sv_StatementService">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel8" value="folosește" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_TransactionsScreen" target="sv_TransactionService">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel9" value="selectează raport" style="endArrow=open;html=1;rounded=0;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_ReportsScreen" target="sc_ReportDetailScreen">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel10" value="folosește" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_ReportDetailScreen" target="sv_ReportService">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel11" value="folosește" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_AtmScreen" target="sv_AtmService">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel12" value="folosește" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sv_AuthService" target="cfg_ApiConfig">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel13" value="folosește" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sv_TransferService" target="cfg_ApiConfig">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel14" value="folosește" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sv_StatementService" target="cfg_ApiConfig">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel15" value="folosește" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sv_TransactionService" target="cfg_ApiConfig">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel16" value="folosește" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sv_ReportService" target="cfg_ApiConfig">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel17" value="folosește" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sv_AtmService" target="cfg_ApiConfig">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel18" value="afișează" style="startArrow=diamond;startFill=1;endArrow=none;html=1;strokeWidth=1.5;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="main_MyApp" target="sc_LoginScreen">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel19" value="stochează token JWT" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#777777;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sv_AuthService" target="ext_FlutterSecureStorage">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="modelrel0" value="afișează conturi" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#999999;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_DashboardScreen" target="m_Account">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="modelrel1" value="afișează tranzacții" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#999999;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_TransactionsScreen" target="m_Transaction">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="modelrel2" value="afișează intrări" style="endArrow=open;dashed=1;html=1;rounded=0;strokeColor=#999999;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sc_StatementScreen" target="m_StatementEntry">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

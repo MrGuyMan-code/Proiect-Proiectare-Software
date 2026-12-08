@@ -1,0 +1,373 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="N0XOaNxuHxHlec1Cnj-u">
+    <mxGraphModel dx="1903" dy="1267" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;fontColor=#17365D;" value="DIAGRAMA DE ACTIVITATE UML – TRANSFER BANCAR" vertex="1">
+          <mxGeometry height="45" width="1100" x="350" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="1" style="ellipse;html=1;aspect=fixed;fillColor=#202124;strokeColor=#202124;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="790" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" value="Utilizatorul introduce IBAN destinație,&#xa;sumă și descriere" vertex="1">
+          <mxGeometry height="65" width="225" x="690" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" value="TransferScreen validează câmpurile&#xa;(nu goale, sumă &gt; 0)" vertex="1">
+          <mxGeometry height="65" width="225" x="690" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1;" value="Câmpuri&#xa;valide?" vertex="1">
+          <mxGeometry height="95" width="165" x="720" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=13;" value="TransferService (Flutter) trimite&#xa;POST /api/transfer cu token JWT" vertex="1">
+          <mxGeometry height="75" width="225" x="690" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;" value="TransferController primește request-ul&#xa;și apelează TransferService (Spring Boot)" vertex="1">
+          <mxGeometry height="75" width="225" x="690" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;fontStyle=1;" value="Există deja o tranzacție&#xa;cu această cheie de&#xa;idempotență?" vertex="1">
+          <mxGeometry height="110" width="185" x="710" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=13;" value="TransferService caută&#xa;contul sursă după IBAN" vertex="1">
+          <mxGeometry height="65" width="225" x="690" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1;" value="Contul sursă&#xa;există?" vertex="1">
+          <mxGeometry height="95" width="165" x="720" y="1015" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=13;" value="TransferService caută contul&#xa;destinație după IBAN" vertex="1">
+          <mxGeometry height="65" width="225" x="690" y="1155" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1;" value="Contul destinație&#xa;există?" vertex="1">
+          <mxGeometry height="95" width="165" x="720" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="d5" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;fontStyle=1;" value="Contul sursă aparține&#xa;clientului logat?" vertex="1">
+          <mxGeometry height="100" width="185" x="710" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="d6" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1;" value="Ambele conturi&#xa;sunt ACTIVE?" vertex="1">
+          <mxGeometry height="95" width="165" x="720" y="1540" as="geometry" />
+        </mxCell>
+        <mxCell id="d7" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1;" value="Monedele sunt&#xa;identice?" vertex="1">
+          <mxGeometry height="95" width="165" x="720" y="1675" as="geometry" />
+        </mxCell>
+        <mxCell id="d8" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1;" value="Soldul sursă ≥&#xa;sumă?" vertex="1">
+          <mxGeometry height="95" width="165" x="720" y="1810" as="geometry" />
+        </mxCell>
+        <mxCell id="d9" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1;" value="Sursa ≠&#xa;destinație?" vertex="1">
+          <mxGeometry height="95" width="165" x="720" y="1945" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="Generează transactionRef&#xa;și creează TransactionsCold + TransactionsHot" vertex="1">
+          <mxGeometry height="75" width="225" x="690" y="2080" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="Salvează TransactionsCold&#xa;în baza de date (INSERT)" vertex="1">
+          <mxGeometry height="65" width="225" x="690" y="2190" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="Salvează TransactionsHot&#xa;în baza de date (INSERT)" vertex="1">
+          <mxGeometry height="65" width="225" x="690" y="2290" as="geometry" />
+        </mxCell>
+        <mxCell id="a10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="Creează LedgerEntry DEBIT&#xa;(sumă negativă) pentru contul sursă" vertex="1">
+          <mxGeometry height="70" width="225" x="690" y="2390" as="geometry" />
+        </mxCell>
+        <mxCell id="a11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="Salvează LedgerEntry DEBIT&#xa;în baza de date (INSERT)" vertex="1">
+          <mxGeometry height="65" width="225" x="690" y="2495" as="geometry" />
+        </mxCell>
+        <mxCell id="a12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="Creează LedgerEntry CREDIT&#xa;(sumă pozitivă) pentru contul destinație" vertex="1">
+          <mxGeometry height="70" width="225" x="690" y="2595" as="geometry" />
+        </mxCell>
+        <mxCell id="a13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="Salvează LedgerEntry CREDIT&#xa;în baza de date (INSERT)" vertex="1">
+          <mxGeometry height="65" width="225" x="690" y="2700" as="geometry" />
+        </mxCell>
+        <mxCell id="a14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="Actualizează soldul cache al contului sursă&#xa;(balance -= sumă)" vertex="1">
+          <mxGeometry height="70" width="225" x="690" y="2800" as="geometry" />
+        </mxCell>
+        <mxCell id="a15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="Actualizează soldul cache al contului destinație&#xa;(balance += sumă)" vertex="1">
+          <mxGeometry height="70" width="225" x="690" y="2905" as="geometry" />
+        </mxCell>
+        <mxCell id="a16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;fontStyle=1;" value="COMMIT tranzacție&#xa;(automat, datorită @Transactional)" vertex="1">
+          <mxGeometry height="70" width="260" x="1080" y="2080" as="geometry" />
+        </mxCell>
+        <mxCell id="a17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" value="TransferController returnează HTTP 200&#xa;cu mesaj de succes și transactionRef" vertex="1">
+          <mxGeometry height="70" width="260" x="1080" y="2190" as="geometry" />
+        </mxCell>
+        <mxCell id="a18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="TransferScreen afișează SnackBar verde&#xa;„Transfer efectuat cu succes”" vertex="1">
+          <mxGeometry height="70" width="260" x="1080" y="2300" as="geometry" />
+        </mxCell>
+        <mxCell id="a19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" value="Navighează înapoi la Dashboard" vertex="1">
+          <mxGeometry height="60" width="260" x="1080" y="2410" as="geometry" />
+        </mxCell>
+        <mxCell id="successFinal" parent="1" style="ellipse;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#188038;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="34" width="34" x="1193" y="2510" as="geometry" />
+        </mxCell>
+        <mxCell id="successInner" parent="1" style="ellipse;html=1;aspect=fixed;fillColor=#188038;strokeColor=#188038;" value="" vertex="1">
+          <mxGeometry height="16" width="16" x="1202" y="2519" as="geometry" />
+        </mxCell>
+        <mxCell id="existing" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" value="Returnează rezultatul tranzacției existente&#xa;(nu creează o tranzacție nouă)" vertex="1">
+          <mxGeometry height="75" width="260" x="1080" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="existingFinal" parent="1" style="ellipse;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#188038;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="34" width="34" x="1193" y="875" as="geometry" />
+        </mxCell>
+        <mxCell id="existingInner" parent="1" style="ellipse;html=1;aspect=fixed;fillColor=#188038;strokeColor=#188038;" value="" vertex="1">
+          <mxGeometry height="16" width="16" x="1202" y="884" as="geometry" />
+        </mxCell>
+        <mxCell id="localError" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="Afișează mesaj de eroare&#xa;pentru câmpurile invalide" vertex="1">
+          <mxGeometry height="70" width="260" x="1080" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="localErrorFinal" parent="1" style="ellipse;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#CC0000;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="34" width="34" x="1193" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="localErrorInner" parent="1" style="ellipse;html=1;aspect=fixed;fillColor=#CC0000;strokeColor=#CC0000;" value="" vertex="1">
+          <mxGeometry height="16" width="16" x="1202" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="ex1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="Aruncă excepție:&#xa;„Contul sursă nu există”" vertex="1">
+          <mxGeometry height="60" width="260" x="1080" y="1032.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ex2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="Aruncă excepție:&#xa;„Contul destinație nu există”" vertex="1">
+          <mxGeometry height="60" width="260" x="1080" y="1135" as="geometry" />
+        </mxCell>
+        <mxCell id="ex3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="Aruncă excepție:&#xa;„Nu ai permisiunea”" vertex="1">
+          <mxGeometry height="60" width="260" x="1080" y="1270" as="geometry" />
+        </mxCell>
+        <mxCell id="0kNW3IcdTbOUIpkBsnEc-1" edge="1" parent="1" source="ex4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="ex3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ex4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="Aruncă excepție:&#xa;„Contul nu este activ”" vertex="1">
+          <mxGeometry height="60" width="260" x="1080" y="1405" as="geometry" />
+        </mxCell>
+        <mxCell id="ex5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="Aruncă excepție:&#xa;„Transferurile între valute diferite nu sunt permise”" vertex="1">
+          <mxGeometry height="65" width="260" x="1080" y="1540" as="geometry" />
+        </mxCell>
+        <mxCell id="ex6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="Aruncă excepție:&#xa;„Fonduri insuficiente”" vertex="1">
+          <mxGeometry height="60" width="260" x="1080" y="1680" as="geometry" />
+        </mxCell>
+        <mxCell id="ex7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="Aruncă excepție:&#xa;„Conturile nu pot fi identice”" vertex="1">
+          <mxGeometry height="60" width="260" x="1080" y="1815" as="geometry" />
+        </mxCell>
+        <mxCell id="rollback" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#F4CCCC;strokeColor=#CC0000;fontSize=13;fontStyle=1;" value="@Transactional execută ROLLBACK automat&#xa;Modificările tranzacționale neconfirmate sunt anulate" vertex="1">
+          <mxGeometry height="80" width="300" x="1440" y="1395" as="geometry" />
+        </mxCell>
+        <mxCell id="httpError" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="TransferController prinde excepția&#xa;și returnează HTTP 400 cu mesajul de eroare" vertex="1">
+          <mxGeometry height="75" width="300" x="1440" y="1530" as="geometry" />
+        </mxCell>
+        <mxCell id="screenError" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="TransferScreen afișează&#xa;SnackBar roșu cu mesajul de eroare" vertex="1">
+          <mxGeometry height="70" width="300" x="1440" y="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="errorFinal" parent="1" style="ellipse;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#CC0000;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="34" width="34" x="1573" y="1930" as="geometry" />
+        </mxCell>
+        <mxCell id="errorInner" parent="1" style="ellipse;html=1;aspect=fixed;fillColor=#CC0000;strokeColor=#CC0000;" value="" vertex="1">
+          <mxGeometry height="16" width="16" x="1582" y="1939" as="geometry" />
+        </mxCell>
+        <mxCell id="t0" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="a1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" edge="1" parent="1" source="a1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" edge="1" parent="1" source="a2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" edge="1" parent="1" source="d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontStyle=1;fontColor=#188038;" target="a3" value="[Da]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" edge="1" parent="1" source="a3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t5" edge="1" parent="1" source="a4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="d2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t6" edge="1" parent="1" source="d2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontStyle=1;fontColor=#188038;" target="a5" value="[Nu]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t7" edge="1" parent="1" source="a5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="d3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t8" edge="1" parent="1" source="d3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontStyle=1;fontColor=#188038;" target="a6" value="[Da]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t9" edge="1" parent="1" source="a6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="d4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t10" edge="1" parent="1" source="d4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontStyle=1;fontColor=#188038;" target="d5" value="[Da]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t11" edge="1" parent="1" source="d5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontStyle=1;fontColor=#188038;" target="d6" value="[Da]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t12" edge="1" parent="1" source="d6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontStyle=1;fontColor=#188038;" target="d7" value="[Da]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t13" edge="1" parent="1" source="d7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontStyle=1;fontColor=#188038;" target="d8" value="[Da]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t14" edge="1" parent="1" source="d8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontStyle=1;fontColor=#188038;" target="d9" value="[Da]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t15" edge="1" parent="1" source="d9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontStyle=1;fontColor=#188038;" target="a7" value="[Da]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t16" edge="1" parent="1" source="a7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t17" edge="1" parent="1" source="a8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t18" edge="1" parent="1" source="a9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t19" edge="1" parent="1" source="a10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t20" edge="1" parent="1" source="a11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t21" edge="1" parent="1" source="a12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t22" edge="1" parent="1" source="a13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t23" edge="1" parent="1" source="a14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t24" edge="1" parent="1" source="a15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="2940" />
+              <mxPoint x="1000" y="2115" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t25" edge="1" parent="1" source="a16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t26" edge="1" parent="1" source="a17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t27" edge="1" parent="1" source="a18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" target="a19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t28" edge="1" parent="1" source="a19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#188038;" target="successFinal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t29" edge="1" parent="1" source="d2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontStyle=1;fontColor=#188038;" target="existing" value="[Da]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t30" edge="1" parent="1" source="existing" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#188038;" target="existingFinal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t31" edge="1" parent="1" source="d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontStyle=1;fontColor=#CC0000;strokeColor=#CC0000;" target="localError" value="[Nu]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t32" edge="1" parent="1" source="localError" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;" target="localErrorFinal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="d3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;fontColor=#CC0000;fontStyle=1;" target="ex1" value="[Nu]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="d4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;fontColor=#CC0000;fontStyle=1;" target="ex2" value="[Nu]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="970" y="1307.5" />
+              <mxPoint x="970" y="1165" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="d5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;fontColor=#CC0000;fontStyle=1;" target="ex3" value="[Nu]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="1450" />
+              <mxPoint x="990" y="1300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="d6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;fontColor=#CC0000;fontStyle=1;" target="ex4" value="[Nu]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="1587.5" />
+              <mxPoint x="1010" y="1435" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="d7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;fontColor=#CC0000;fontStyle=1;" target="ex5" value="[Nu]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="1722.5" />
+              <mxPoint x="1030" y="1572.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="d8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;fontColor=#CC0000;fontStyle=1;" target="ex6" value="[Nu]">
+          <mxGeometry relative="1" x="-0.0015" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="1857.5" />
+              <mxPoint x="1060" y="1710" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="d9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;fontColor=#CC0000;fontStyle=1;" target="ex7" value="[Nu]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" edge="1" parent="1" source="ex1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;" target="rollback">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1680" y="1062.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r2" edge="1" parent="1" source="ex2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;" target="rollback">
+          <mxGeometry relative="1" x="-0.0951" as="geometry">
+            <Array as="points">
+              <mxPoint x="1630" y="1165" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r3" edge="1" parent="1" source="ex3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;" target="rollback">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" edge="1" parent="1" source="ex4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;" target="rollback">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" edge="1" parent="1" source="ex5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;" target="rollback">
+          <mxGeometry relative="1" x="0.12" as="geometry">
+            <Array as="points">
+              <mxPoint x="1390" y="1572.5" />
+              <mxPoint x="1390" y="1460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r6" edge="1" parent="1" source="ex6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;" target="rollback">
+          <mxGeometry relative="1" x="-0.2928" as="geometry">
+            <Array as="points">
+              <mxPoint x="1210" y="1790" />
+              <mxPoint x="1770" y="1790" />
+              <mxPoint x="1770" y="1460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r7" edge="1" parent="1" source="ex7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;" target="rollback">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1800" y="1845" />
+              <mxPoint x="1800" y="1435" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r8" edge="1" parent="1" source="rollback" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;" target="httpError">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r9" edge="1" parent="1" source="httpError" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;" target="screenError">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r10" edge="1" parent="1" source="screenError" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#CC0000;" target="errorFinal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;align=left;spacing=8;" value="LEGENDĂ&#xa;● Nod inițial&#xa;◎ Nod final&#xa;Dreptunghi rotunjit: activitate&#xa;Romb: decizie / condiție&#xa;Verde: flux de succes&#xa;Roșu: flux de eroare / excepție&#xa;[Da] și [Nu]: condițiile tranzițiilor" vertex="1">
+          <mxGeometry height="170" width="400" x="70" y="2700" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#E1F5E1;strokeColor=#82B366;fontSize=12;align=left;spacing=8;" value="NOTĂ TEHNICĂ&#xa;• Ramura de idempotență returnează rezultatul existent fără să creeze o tranzacție nouă.&#xa;• Erorile de validare locală se opresc înainte de request-ul HTTP.&#xa;• Pentru excepțiile din procesarea backend, @Transactional execută ROLLBACK asupra modificărilor tranzacționale neconfirmate.&#xa;• Fluxul de persistență se execută numai după trecerea tuturor validărilor." vertex="1">
+          <mxGeometry height="170" width="720" x="1010" y="2700" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

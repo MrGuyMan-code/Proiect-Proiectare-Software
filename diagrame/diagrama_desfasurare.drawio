@@ -1,0 +1,117 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="WrC03y6Tc7ucwqg5gYjc">
+    <mxGraphModel dx="1313" dy="874" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;fontColor=#1a1a1a;" value="DIAGRAMA DE DESFĂȘURARE – SISTEM BANCAR" vertex="1">
+          <mxGeometry height="45" width="850" x="430" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="clientNode" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=18;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=12;" value="&lt;&lt;device&gt;&gt;&lt;br&gt;&lt;b&gt;Dispozitiv Client&lt;/b&gt;&lt;br&gt;Telefon / Emulator Android" vertex="1">
+          <mxGeometry height="420" width="390" x="60" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="frontendApk" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=center;" value="&lt;&lt;artifact&gt;&gt;&lt;br&gt;&lt;b&gt;frontend.apk&lt;/b&gt;&lt;br&gt;Flutter Client App" vertex="1">
+          <mxGeometry height="85" width="145" x="105" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="atmApk" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;align=center;" value="&lt;&lt;artifact&gt;&gt;&lt;br&gt;&lt;b&gt;atm.apk&lt;/b&gt;&lt;br&gt;Flutter ATM App&lt;br&gt;(opțional)" vertex="1">
+          <mxGeometry height="85" width="145" x="265" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="secureStorage" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=center;" value="&lt;&lt;artifact&gt;&gt;&lt;br&gt;&lt;b&gt;FlutterSecureStorage&lt;/b&gt;&lt;br&gt;Stocare locală JWT" vertex="1">
+          <mxGeometry height="85" width="185" x="145" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="clientNetwork" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontColor=#444444;" value="Acces Internet / Rețea locală" vertex="1">
+          <mxGeometry height="30" width="250" x="125" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="appServer" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=18;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=12;" value="&lt;&lt;node&gt;&gt;&lt;br&gt;&lt;b&gt;Server Aplicație&lt;/b&gt;&lt;br&gt;Calculator local / Server Linux&lt;br&gt;Port REST: 8080" vertex="1">
+          <mxGeometry height="570" width="470" x="650" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="springJar" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;align=center;" value="&lt;&lt;artifact&gt;&gt;&lt;br&gt;&lt;b&gt;app-0.0.1-SNAPSHOT.jar&lt;/b&gt;&lt;br&gt;Spring Boot Application" vertex="1">
+          <mxGeometry height="85" width="205" x="700" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="tomcat" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=12;align=center;" value="&lt;&lt;executionEnvironment&gt;&gt;&lt;br&gt;&lt;b&gt;Tomcat 11&lt;/b&gt;&lt;br&gt;Embedded Web Server&lt;br&gt;REST API – 8080" vertex="1">
+          <mxGeometry height="85" width="150" x="930" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="applicationProperties" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=center;" value="&lt;&lt;artifact&gt;&gt;&lt;br&gt;&lt;b&gt;application.properties&lt;/b&gt;&lt;br&gt;DB_URL • DB_USER&lt;br&gt;DB_PASS" vertex="1">
+          <mxGeometry height="90" width="170" x="700" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="hikari" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=2;fontSize=12;align=center;" value="&lt;&lt;component&gt;&gt;&lt;br&gt;&lt;b&gt;HikariCP&lt;/b&gt;&lt;br&gt;Connection Pool&lt;br&gt;Max 10 conexiuni" vertex="1">
+          <mxGeometry height="90" width="180" x="900" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="jwtSecret" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=center;" value="&lt;&lt;secure artifact&gt;&gt;&lt;br&gt;&lt;b&gt;JWT Secret&lt;/b&gt;&lt;br&gt;Variabilă de mediu" vertex="1">
+          <mxGeometry height="85" width="190" x="770" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="serverNote" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;spacing=8;" value="Configurare server:&lt;br&gt;• DB_URL&lt;br&gt;• DB_USER&lt;br&gt;• DB_PASS&lt;br&gt;• Port aplicație: 8080" vertex="1">
+          <mxGeometry height="110" width="100" x="1000" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="dbServer" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=18;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=12;" value="&lt;&lt;node&gt;&gt;&lt;br&gt;&lt;b&gt;Server Bază de date&lt;/b&gt;&lt;br&gt;MySQL Server / MariaDB&lt;br&gt;Port: 3306" vertex="1">
+          <mxGeometry height="540" width="420" x="1420" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="mysqlArtifact" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=12;align=center;" value="&lt;&lt;artifact&gt;&gt;&lt;br&gt;&lt;b&gt;MySQL 8.0&lt;/b&gt;&lt;br&gt;Database Server" vertex="1">
+          <mxGeometry height="75" width="220" x="1530" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="database" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#ffffff;strokeColor=#b85450;strokeWidth=2;fontSize=12;align=center;" value="&lt;&lt;database&gt;&gt;&lt;br&gt;&lt;b&gt;sistem_bancar_db&lt;/b&gt;&lt;br&gt;&lt;br&gt;users_app&lt;br&gt;clienti&lt;br&gt;accounts&lt;br&gt;transactions_cold&lt;br&gt;transactions_hot&lt;br&gt;ledger_entries&lt;br&gt;account_balance_snapshots&lt;br&gt;... alte tabele" vertex="1">
+          <mxGeometry height="240" width="300" x="1480" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="innodb" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;strokeWidth=2;fontSize=12;align=center;" value="&lt;&lt;storage engine&gt;&gt;&lt;br&gt;&lt;b&gt;InnoDB&lt;/b&gt;&lt;br&gt;ACID Transactions" vertex="1">
+          <mxGeometry height="55" width="220" x="1520" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="browserNode" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=18;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=12;" value="&lt;&lt;device&gt;&gt;&lt;br&gt;&lt;b&gt;Browser Web&lt;/b&gt;&lt;br&gt;Chrome / Firefox / Edge&lt;br&gt;(opțional – Flutter Web)" vertex="1">
+          <mxGeometry height="230" width="390" x="60" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="atmWeb" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;align=center;" value="&lt;&lt;artifact&gt;&gt;&lt;br&gt;&lt;b&gt;ATMApp&lt;/b&gt;&lt;br&gt;Flutter Web Build&lt;br&gt;Interfață ATM în browser" vertex="1">
+          <mxGeometry height="95" width="220" x="145" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="clientToServer" edge="1" parent="1" source="clientNode" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#008a00;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" target="appServer" value="HTTP / JSON&lt;br&gt;Port 8080&lt;br&gt;HTTPS în producție&lt;br&gt;HTTP în dezvoltare">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="330" />
+              <mxPoint x="530" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="browserToServer" edge="1" parent="1" source="browserNode" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9673a6;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" target="appServer" value="HTTP / JSON&lt;br&gt;Port 8080&lt;br&gt;API pentru ATM&lt;br&gt;http://localhost:8080">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="860" />
+              <mxPoint x="530" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="serverToDb" edge="1" parent="1" source="appServer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#b85450;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;" target="dbServer" value="JDBC / MySQL&lt;br&gt;Port 3306&lt;br&gt;HikariCP – max 10 conexiuni&lt;br&gt;Query-uri SQL">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1200" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jarTomcat" edge="1" parent="1" source="springJar" style="dashed=1;endArrow=open;html=1;strokeColor=#82b366;fontSize=10;" target="tomcat" value="rulează în">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jarHikari" edge="1" parent="1" source="springJar" style="dashed=1;endArrow=open;html=1;strokeColor=#82b366;fontSize=10;" target="hikari" value="utilizează">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jarProperties" edge="1" parent="1" source="springJar" style="dashed=1;endArrow=open;html=1;strokeColor=#d6b656;fontSize=10;" target="applicationProperties" value="configurat prin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jarJwt" edge="1" parent="1" source="springJar" style="dashed=1;endArrow=open;html=1;strokeColor=#b85450;fontSize=10;" target="jwtSecret" value="citește secretul din mediu">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mysqlDb" edge="1" parent="1" source="mysqlArtifact" style="dashed=1;endArrow=open;html=1;strokeColor=#b85450;fontSize=10;" target="database" value="gestionează">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dbEngine" edge="1" parent="1" source="database" style="dashed=1;endArrow=open;html=1;strokeColor=#b85450;fontSize=10;" target="innodb" value="motor de stocare">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="noDirectDb" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=12;align=left;spacing=10;" value="&lt;b&gt;IMPORTANT&lt;/b&gt;&lt;br&gt;Nu există conexiune directă între Dispozitivul Client și Serverul Bază de date.&lt;br&gt;&lt;br&gt;Toate operațiile trec prin Spring Boot, care validează JWT și execută interogările SQL." vertex="1">
+          <mxGeometry height="150" width="650" x="670" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacing=8;" value="&lt;b&gt;LEGENDĂ&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#008a00&quot;&gt;━━━&lt;/font&gt; HTTP / JSON – comunicație Client → Server&lt;br&gt;&lt;font color=&quot;#b85450&quot;&gt;━━━&lt;/font&gt; JDBC / MySQL – comunicație Server → DB&lt;br&gt;&lt;font color=&quot;#9673a6&quot;&gt;━━━&lt;/font&gt; Browser Web → Server&lt;br&gt;Dreptunghi 3D = nod fizic / logic&lt;br&gt;Document = artefact software" vertex="1">
+          <mxGeometry height="145" width="550" x="60" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="deploymentNote" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;align=left;spacing=8;" value="Observație: Browserul Web este opțional și reprezintă varianta Flutter Web a aplicației ATM. Dacă folosești exclusiv aplicația Android, acest nod nu este necesar. Serverul de aplicație și serverul MySQL pot rula pe aceeași mașină sau pe mașini diferite." vertex="1">
+          <mxGeometry height="100" width="850" x="700" y="1030" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
